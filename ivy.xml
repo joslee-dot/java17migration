@@ -26,6 +26,13 @@
         -->
         <dependency org="org.slf4j" name="slf4j-api" rev="${org.slf4j.version}"/>
 
+        <!--
+        https://mvnrepository.com/artifact/org.slf4j/slf4j-simple
+
+        Concrete SLF4J binding so Velocity logging works at runtime.
+        -->
+        <dependency org="org.slf4j" name="slf4j-simple" rev="${org.slf4j.version}"/>
+
 
         <!--
         https://mvnrepository.com/artifact/junit/junit
@@ -54,6 +61,13 @@
         We use groovy only to perform script tasks in the ant build script
         -->
         <dependency org="org.apache.groovy" name="groovy" rev="${groovy.version}"/>
+
+        <!--
+        https://mvnrepository.com/artifact/org.apache.groovy/groovy-ant
+
+        Groovy Ant task (org.codehaus.groovy.ant.Groovy) moved to a separate module in Groovy 4.
+        -->
+        <dependency org="org.apache.groovy" name="groovy-ant" rev="${groovy.version}"/>
 
     </dependencies>
 
